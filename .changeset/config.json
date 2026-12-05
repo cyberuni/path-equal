@@ -9,6 +9,7 @@
 	"changelog": "@changesets/cli/changelog",
 	"commit": false,
 	"fixed": [],
+	"format": false,
 	"ignore": ["uni-path"],
 	"linked": [],
 	"title": "chore: version packages",
