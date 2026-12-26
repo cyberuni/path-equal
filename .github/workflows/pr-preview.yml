@@ -15,7 +15,7 @@ permissions: {}
 
 jobs:
   preview:
-    uses: repobuddy/.github/.github/workflows/pnpm-pages-preview.yml@v2
+    uses: repobuddy/.github/.github/workflows/pnpm-pages-preview.yml@feat/bun-pages-previews
     permissions:
       contents: write # push to gh-pages
       pull-requests: write # the preview comment
