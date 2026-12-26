@@ -5,7 +5,7 @@ import { defineConfig } from 'astro/config'
 
 export default defineConfig({
 	site: 'https://cyberuni.github.io',
-	base: '/path-equal/',
+	base: process.env.SITE_BASE ?? '/path-equal/',
 	server: { open: '/path-equal/' },
 	vite: { plugins: [tailwindcss()] },
 	integrations: [
